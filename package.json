@@ -1,0 +1,12 @@
+{
+  "name": "stormglass-flight",
+  "private": true,
+  "type": "module",
+  "description": "Stormglass — a brass biplane storm run over a flooded art-deco city. Static, offline, hand-written Canvas 2D.",
+  "scripts": {
+    "serve": "node serve.ts",
+    "test": "node --test test/flight.test.mjs",
+    "shots": "node capture.mjs shots",
+    "drive": "node capture.mjs drive"
+  }
+}
